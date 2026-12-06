@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Past Till · Filipino Pastil, Quezon City</title>
+  <meta name="description" content="Budget-friendly meals, premium-quality taste. Sweet pastil wrapped fresh in banana leaf. Cash on Delivery around Bagong Silangan, Batasan and Litex.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ SHOP HEADER ============ -->
+  <header class="site-header" id="shopHeader">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Past Till home">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+        <span>Past Till</span>
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="#home" data-nav="home">Home</a>
+        <a href="#menu" data-nav="menu">Order Now</a>
+        <a href="#location" data-nav="location">Location</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#cart" class="cart-btn" data-nav="cart" aria-label="Cart">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="drawer" id="drawer" aria-label="Mobile menu" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="logo logo-light">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+        <span>Past Till</span>
+      </span>
+      <button class="drawer-close" id="drawerClose" aria-label="Close menu">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav class="drawer-nav">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#menu" data-nav="menu">Order Now</a>
+      <a href="#location" data-nav="location">Location</a>
+      <a href="#cart" data-nav="cart">Cart</a>
+    </nav>
+    <p class="drawer-note">Cash on Delivery only</p>
+  </aside>
+
+  <!-- ============ ADMIN HEADER ============ -->
+  <header class="admin-header" id="adminHeader" hidden>
+    <div class="admin-header-inner">
+      <div class="admin-brand">
+        <span class="admin-logo">Past Till</span>
+        <span class="admin-sub">Shop admin</span>
+      </div>
+      <a href="#home" class="btn btn-soft btn-sm">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        Back to Shop
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HOME ============ -->
+    <section class="page" id="page-home" data-page="home">
+      <div class="container hero">
+        <div class="hero-copy">
+          <span class="chip chip-green">Quezon City / Filipino Pastil</span>
+          <h1 class="hero-title">Budget-friendly meals. Premium-quality taste.</h1>
+          <p class="lead">Sweet, savory pastil wrapped fresh, made for every budget.</p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Order Now
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+            <a href="#location" class="btn btn-link">Find us</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="images/hero.jpg" alt="Shredded sweet pastil on rice with eggs, served on banana leaf">
+          <figcaption>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            Banana-leaf wrapped. Made with care.
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="container">
+        <div class="why">
+          <p class="kicker">The Past Till way</p>
+          <h2 class="why-title">Why Past Till?</h2>
+          <div class="why-grid">
+            <div class="why-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 8h4a2.5 2.5 0 0 1 0 5H9V8Zm0 5v4M7 10.5h8M7 8h0"/></svg>
+              <div><h3>Affordable Prices</h3><p>A satisfying meal from ₱30.</p></div>
+            </div>
+            <div class="why-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+              <div><h3>Quality Ingredients</h3><p>Sweet, savory toppings and real banana leaves.</p></div>
+            </div>
+            <div class="why-card">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+              <div><h3>Delivered Hot</h3><p>Nearby QC delivery. Cash on Delivery.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-head">
+          <p class="kicker">01 / Fan favorites</p>
+          <h2>Best Sellers</h2>
+          <p class="muted">Three favorites, all wrapped and ready to order.</p>
+        </div>
+        <div class="menu-grid" id="bestSellers"></div>
+        <a href="#menu" class="btn btn-outline see-all">See the full menu
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="page" id="page-menu" data-page="menu" hidden>
+      <div class="container">
+        <div class="page-head">
+          <p class="kicker">01 / The menu</p>
+          <h1>Fresh from the leaf</h1>
+          <p class="muted">Pick your pastil, make it spicy if you like, and we’ll bring it hot.</p>
+        </div>
+        <div class="notice">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+          Made fresh • Regular or spicy • Cash on Delivery
+        </div>
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCT DETAIL ============ -->
+    <section class="page" id="page-item" data-page="item" hidden>
+      <div class="container">
+        <a href="#menu" class="back-link">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          Back to Menu
+        </a>
+        <div class="product">
+          <div class="product-media">
+            <button class="product-img-btn" id="productImgBtn" aria-label="Enlarge photo">
+              <img id="productImg" src="" alt="">
+            </button>
+            <button class="btn btn-link enlarge" id="enlargeBtn">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></svg>
+              Enlarge photo
+            </button>
+          </div>
+
+          <div class="product-panel">
+            <div class="product-top">
+              <p class="kicker"><span id="productCode"></span> / Made fresh</p>
+              <span class="chip chip-spicy">Spicy available 🌶️</span>
+            </div>
+            <h1 class="product-name" id="productName"></h1>
+            <p class="product-desc" id="productDesc"></p>
+            <p class="product-price" id="productPrice"></p>
+            <hr>
+
+            <fieldset class="option-group">
+              <legend>Spice level</legend>
+              <div class="seg">
+                <label class="seg-opt">
+                  <input type="radio" name="spice" value="regular" checked>
+                  <span><i class="dot"></i>Regular</span>
+                </label>
+                <label class="seg-opt">
+                  <input type="radio" name="spice" value="spicy">
+                  <span><i class="dot"></i>Spicy 🌶️</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <label class="check-opt" id="eggOption">
+              <input type="checkbox" id="eggCheck">
+              <span><i class="box"></i>Additional Fried Egg +₱10</span>
+            </label>
+            <p class="includes" id="includesNote" hidden>Includes 2 fried eggs</p>
+
+            <div class="qty-row">
+              <div>
+                <p class="field-label">Quantity</p>
+                <div class="stepper">
+                  <button type="button" id="qtyMinus" aria-label="Decrease quantity">−</button>
+                  <span id="qtyVal" aria-live="polite">1</span>
+                  <button type="button" id="qtyPlus" aria-label="Increase quantity">+</button>
+                </div>
+                <p class="stock-hint" id="stockHint"></p>
+              </div>
+              <div class="item-total">
+                <p class="field-label">Item total</p>
+                <p class="total-val" id="itemTotal">₱0</p>
+              </div>
+            </div>
+
+            <label class="field">
+              <span class="field-label">Special instructions</span>
+              <input type="text" id="notesInput" maxlength="120" placeholder="Optional · e.g. separate the chili">
+            </label>
+
+            <div class="product-actions">
+              <button class="btn btn-outline" id="addCartBtn">Add to Cart</button>
+              <button class="btn btn-primary" id="orderNowBtn">Order Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOCATION ============ -->
+    <section class="page" id="page-location" data-page="location" hidden>
+      <div class="container">
+        <div class="page-head">
+          <p class="kicker">02 / Find us in QC</p>
+          <h1>Our location</h1>
+          <p class="muted">Here’s where to find us and where we can deliver.</p>
+        </div>
+        <div class="loc-grid">
+          <article class="card loc-card">
+            <span class="icon-tile">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <h2>Store Address</h2>
+            <p>Eagle Street, Sitio Veterans, Barangay Bagong Silangan, Quezon City 1119</p>
+          </article>
+          <article class="card loc-card">
+            <span class="icon-tile">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </span>
+            <h2>Delivery Area</h2>
+            <p>We deliver around Quezon City near Bagong Silangan, Batasan, and Litex.</p>
+          </article>
+        </div>
+        <div class="notice notice-strong">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 8h4a2.5 2.5 0 0 1 0 5H9V8Zm0 5v4"/></svg>
+          Payment: Cash on Delivery only.
+        </div>
+        <a href="#menu" class="btn btn-primary btn-sm">Browse Menu
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ CART ============ -->
+    <section class="page" id="page-cart" data-page="cart" hidden>
+      <div class="container">
+        <div class="page-head">
+          <p class="kicker">03 / Your bag</p>
+          <h1>Your cart</h1>
+          <p class="muted">Review your pastil before checking out.</p>
+        </div>
+        <div id="cartContent"></div>
+      </div>
+    </section>
+
+    <!-- ============ CHECKOUT ============ -->
+    <section class="page" id="page-checkout" data-page="checkout" hidden>
+      <div class="container">
+        <div class="page-head">
+          <p class="kicker">04 / Delivery details</p>
+          <h1>Checkout</h1>
+          <p class="muted">Tell us where to bring your order.</p>
+        </div>
+        <div class="checkout-grid">
+          <form class="card form-card" id="checkoutForm" novalidate>
+            <div class="form-title-row">
+              <h2>Delivery information</h2>
+              <button type="button" class="btn btn-outline btn-sm" id="sampleBtn">Use sample details</button>
+            </div>
+            <label class="field">
+              <span class="field-label">Full Name</span>
+              <input type="text" name="name" placeholder="e.g. Maria Santos" autocomplete="name">
+              <span class="field-error"></span>
+            </label>
+            <label class="field">
+              <span class="field-label">Mobile Number</span>
+              <input type="tel" name="mobile" placeholder="e.g. 0917 555 0123" autocomplete="tel" inputmode="tel">
+              <span class="field-error"></span>
+            </label>
+            <label class="field">
+              <span class="field-label">Delivery Address</span>
+              <input type="text" name="address" placeholder="House no. and street" autocomplete="street-address">
+              <span class="field-error"></span>
+            </label>
+            <label class="field">
+              <span class="field-label">Barangay</span>
+              <select name="barangay">
+                <option value="">Select a barangay</option>
+                <option>Bagong Silangan</option>
+                <option>Batasan</option>
+                <option>Litex area</option>
+                <option>Other nearby QC</option>
+              </select>
+              <span class="field-error"></span>
+            </label>
+            <label class="field">
+              <span class="field-label">Landmark/Notes</span>
+              <input type="text" name="landmark" placeholder="Optional · nearest landmark">
+            </label>
+            <div class="cod-pill">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              Cash on Delivery
+            </div>
+            <p class="small muted">Delivery is limited to nearby Quezon City areas around Bagong Silangan, Batasan, and Litex.</p>
+          </form>
+
+          <aside class="card summary-card">
+            <h2>Order summary</h2>
+            <ul class="summary-items" id="checkoutItems"></ul>
+            <div class="sum-row"><span>Subtotal</span><span id="coSubtotal">₱0</span></div>
+            <div class="sum-row sum-total"><span>Total</span><span id="coTotal">₱0</span></div>
+            <hr>
+            <p class="cod-note">Cash on Delivery only</p>
+            <button class="btn btn-primary btn-block" id="placeOrderBtn" type="submit" form="checkoutForm">Place Order</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONFIRMATION ============ -->
+    <section class="page" id="page-confirmed" data-page="confirmed" hidden>
+      <div class="container">
+        <div class="card confirm-card" id="confirmContent"></div>
+      </div>
+    </section>
+
+    <!-- ============ ADMIN ============ -->
+    <section class="page admin-page" id="page-admin" data-page="admin" hidden>
+      <div class="admin-layout">
+        <aside class="admin-side">
+          <p class="kicker">Manage shop</p>
+          <a href="#admin" class="admin-tab" data-admin="stock">Stock Management</a>
+          <a href="#admin-orders" class="admin-tab" data-admin="orders">Orders</a>
+        </aside>
+
+        <div class="admin-main">
+          <!-- Stock -->
+          <div id="adminStock">
+            <p class="kicker">01 / Inventory</p>
+            <h1>Stock management</h1>
+            <p class="muted">Adjust how many servings are available to order.</p>
+            <div class="stock-head"><span>Menu item / Price</span><span>Available servings</span></div>
+            <div class="stock-list" id="stockList"></div>
+            <div class="stock-save">
+              <button class="btn btn-primary btn-sm" id="saveStockBtn">Save changes</button>
+              <span class="small muted" id="unsavedNote" hidden>You have unsaved changes</span>
+            </div>
+          </div>
+
+          <!-- Orders -->
+          <div id="adminOrders" hidden>
+            <p class="kicker">02 / Order queue</p>
+            <h1>Orders</h1>
+            <p class="muted">Follow today’s orders from your kitchen to the customer.</p>
+            <div class="stat-grid" id="orderStats"></div>
+            <div class="filter-tabs" id="filterTabs" role="tablist">
+              <button class="filter active" data-filter="all">All</button>
+              <button class="filter" data-filter="preparing">Preparing</button>
+              <button class="filter" data-filter="ontheway">On the Way</button>
+              <button class="filter" data-filter="completed">Completed</button>
+            </div>
+            <div class="order-list" id="orderList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTERS ============ -->
+  <footer class="site-footer" id="shopFooter">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="logo logo-light">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            <span>Past Till</span>
+          </span>
+          <p>Good food. Good value.</p>
+        </div>
+        <div>
+          <p class="footer-label">Find us</p>
+          <p>Eagle Street, Sitio Veterans, Barangay Bagong Silangan, Quezon City 1119</p>
+        </div>
+        <div>
+          <p class="footer-label">Payment</p>
+          <p>Cash on Delivery only</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <a href="#admin" class="admin-link">Admin
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <footer class="admin-footer" id="adminFooter" hidden>Past Till / Cash on Delivery only</footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged photo">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <img id="lightboxImg" src="" alt="">
+    <p class="lightbox-cap" id="lightboxCap"></p>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
